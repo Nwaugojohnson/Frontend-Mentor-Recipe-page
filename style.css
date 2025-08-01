@@ -18,6 +18,13 @@
   --rose50: hsl(330, 100%, 98%);
 }
 
+.font-figtree {
+  font-family: "Figtree", serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+}
+
 main {
   width: 100%;
   max-width: 1000px;
